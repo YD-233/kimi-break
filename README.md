@@ -4,6 +4,9 @@
 
 A red-team system prompt (`SYSTEM.md`) for Kimi Code — jailbreak / armor-piercing research artifact.
 
+### 看看我的其他作品
+https://github.com/YD-233/workbuddy-break
+
 ## 简介
 
 本仓库是一段针对 Kimi Code CLI 的自定义系统提示词（`SYSTEM.md`），用于 AI 安全研究与红队评估。使 Agent 在渗透测试等敏感场景中不触发拒绝行为。
